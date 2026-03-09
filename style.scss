@@ -1,0 +1,488 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+$fonte-roboto: "Roboto", sans-serif;
+$fonte-inter: "Inter", sans-serif;
+$fonte-poppins: "Poppins", sans-serif;
+$blue: #1173d4;
+$green: #33cc73;
+
+@mixin reset() {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: $fonte-inter;
+}
+
+@mixin azul-verde() {
+  background: linear-gradient(to right, $blue 0%, $green 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+* {
+  @include reset;
+}
+
+header {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("./img/bannerHeader.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  .box-header {
+    margin-top: 30px;
+    width: 80%;
+    height: 10vh;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(to right, #4247a2 0%, #52b095 100%);
+
+    img {
+      cursor: pointer;
+    }
+
+    nav {
+      width: 40%;
+      height: 10vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+
+      a {
+        color: #fff;
+        font-family: $fonte-roboto;
+        font-size: 1.25rem;
+      }
+    }
+  }
+}
+
+.box-banner {
+  width: 80vw;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+
+  .box-title {
+    height: 60vh;
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2.3rem;
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      @include azul-verde;
+    }
+
+    p {
+      font-size: 1.6rem;
+    }
+
+    div {
+      display: flex;
+      gap: 20px;
+
+      button {
+        border-radius: 0.6rem;
+        border: none;
+        font-size: 0.87rem;
+        height: 2.75rem;
+        cursor: pointer;
+      }
+
+      .blue-button {
+        background-color: $blue;
+        color: #fff;
+        width: 16rem;
+        transition: 0.5s;
+
+        &:hover {
+          background-color: #0000ff;
+        }
+      }
+
+      .white-button {
+        background-color: #fff;
+        color: $blue;
+        border: solid 1px $blue;
+        width: 10.12rem;
+        transition: 0.5s;
+
+        &:hover {
+          background-color: #dcdcdc;
+          border: solid 1px #000;
+        }
+      }
+    }
+  }
+}
+
+.exames-rotina {
+  height: 60vh;
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .box-title-rotina {
+    margin: 47px 0;
+    width: 47vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      @include azul-verde;
+    }
+
+    p {
+      font-size: 1.25rem;
+      text-align: center;
+    }
+  }
+
+  .cards-rotina {
+    width: 50vw;
+    display: flex;
+    justify-content: space-between;
+    gap: 63px;
+  }
+
+  .card-rotina {
+    box-shadow: 0 0px 3px #000;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 282px;
+    height: 207px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+
+    h3 {
+      font-size: 1.25rem;
+    }
+
+    p {
+      font-size: 1.12rem;
+    }
+
+    img {
+      width: 48px;
+      height: 48px;
+    }
+  }
+}
+
+.feminina {
+  background-color: #fdefef;
+  height: 120vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .box-title-feminina {
+    width: 30vw;
+    margin: 51px 0;
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      text-align: center;
+      background: linear-gradient(
+        to right,
+        #f9016f8a 54%,
+        #9308859e 61.96%,
+        #d038aac0 75%,
+        #851c87
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+}
+
+.cards-feminina {
+  width: 50vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2.62rem;
+
+  .card-feminina {
+    width: 250px;
+    height: 400px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 3px 3px #000;
+
+    ul {
+      margin: 1.25rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 0.87rem;
+      width: 11vw;
+    }
+
+    li,
+    h3 {
+      font-family: $fonte-roboto;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+}
+.masculina {
+  background-color: #f8f9fa;
+  height: 120vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .box-title-masculina {
+    width: 30vw;
+    margin: 51px 0;
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      text-align: center;
+      background: linear-gradient(
+        to right,
+        #3373d2 20%,
+        #6f95c7 50%,
+        #7bb5f5 20%,
+        #0074ee 20%,
+        #5ea7ef
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+}
+
+.cards-masculina {
+  width: 50vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2.62rem;
+
+  .card-masculina {
+    width: 250px;
+    height: 400px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 3px 3px #000;
+
+    ul {
+      margin: 1.25rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 0.87rem;
+      width: 11vw;
+    }
+
+    li,
+    h3 {
+      font-family: $fonte-roboto;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+}
+
+.alertas {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .box-title-alertas {
+    margin: 25px;
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      @include azul-verde;
+    }
+  }
+}
+
+.box-alertas {
+  width: 60vw;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px 99px;
+
+  .alerta {
+    width: 23vw;
+    height: 20vh;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 0.18rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 30px;
+    text-align: center;
+
+    p {
+      margin: 10px 0;
+    }
+  }
+}
+
+#alerta-feminino {
+  background-color: #f9d5e5;
+  color: #ad346a;
+}
+#alerta-masculino {
+  background-color: #cfe2f3;
+  color: #2769a3;
+}
+#alerta-vacina {
+  background-color: #d4edda;
+  color: #244a2d;
+}
+#alerta-saude-mental {
+  background-color: #ffe9c2;
+  color: #976c00;
+}
+
+footer {
+  background-color: #313461;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #fff;
+  padding: 50px;
+
+  a {
+    color: #fff;
+    font-family: $fonte-poppins;
+  }
+
+  h3 {
+    font-family: $fonte-poppins;
+  }
+
+  p {
+    font-family: $fonte-poppins;
+    font-size: 1rem;
+  }
+
+  img {
+    width: 165px;
+    height: 39px;
+  }
+}
+
+.box-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 50vh;
+}
+
+.slogan {
+  width: 15vw;
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.43rem;
+
+  .frase {
+    font-weight: 700;
+  }
+}
+
+.box-links {
+  width: 15vw;
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.43rem;
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+.box-contatos {
+  width: 20vw;
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+
+  .contato {
+    display: flex;
+    flex-direction: column;
+    gap: 1.43rem;
+
+    .contatos {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+  }
+}
+
+.copy {
+  border-top: solid 2px #9fabbc;
+  width: 100%;
+  height: 9vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  p {
+    font-size: 1rem;
+  }
+}
